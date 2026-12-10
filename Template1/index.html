@@ -1,0 +1,116 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com https://www.youtube-nocookie.com; form-action 'none'; base-uri 'self'; object-src 'none'"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="style.css" />
+
+<title>Blogin – Blog frontend demo</title>
+    <meta name="description" content="Responsive blog layout with article cards, sidebar and navigation.">
+    <link rel="stylesheet" href="../assets/demo.css">
+    <link rel="stylesheet" href="../css/legal.css">
+</head>
+
+<body>
+<a class="demo-skip" href="#demo-main">Skip to content</a>
+<header>
+	<div class="center-block-main">
+    	<a href="index.html"><img src="images/logo.jpg" alt="Blogin" class="logo"></a>
+        <nav>
+        	<ul class="manu">
+            	<li><a href="#">Journal</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Work</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav> 
+    </div>
+</header>
+
+<div class="center-block-main content">
+	<main id="demo-main" tabindex="-1">
+        <h1 class="demo-sr-only">Blogin</h1>
+    	<article>
+        	<header>
+            	<img src="images/img1.jpg" alt="Person jumping in a rocky mountain landscape">
+                <p class="publish">Published by Arbi Akbulatov 01.01.2020</p>
+            </header>
+            <h2>Duis aute irure dolor in henderit in voluptate.</h2>
+            <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipop ex ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
+
+<p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur...</p>
+			<p><a href="#" class="more">Continue Reading</a></p>
+        </article>
+        
+        <article>
+        	<header>
+            	<img src="images/img2.jpg" alt="Woman standing between rocks by a lake">
+                <p class="publish">Published by Andrey Bernackiy 01.05.2020</p>
+            </header>
+            <h2>Duis aute irure dolor in henderit in voluptate.</h2>
+            <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipop ex ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
+
+<p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur...</p>
+			<p><a href="#" class="more">Continue Reading</a></p>
+        </article>
+    </main>
+    <aside>
+    	<div class="widget">
+        	<h2>Search</h2>
+            <div role="group" data-demo-form aria-label="Demo only – please do not enter real personal data.">
+            	<input type="search" class="search" placeholder="What are you looking for?" aria-label="What are you looking for?"> 
+            </div>
+        </div>
+        
+        <div class="widget">
+        	<h2>categories</h2>
+            <nav>
+            	<ul>
+                	<li><a href="#">Weekend</a></li>
+                    <li><a href="#">Nature</a></li>
+                    <li><a href="#">Work</a></li>
+                    <li><a href="#">Holiday</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+        <div class="widget">
+        	<h2>Stay Tuned.</h2>
+            
+            <div class="subsrcibe">
+                <div role="group" data-demo-form aria-label="Demo only – please do not enter real personal data.">
+                    <input type="email" placeholder="Your Email" class="subsribe-input" aria-label="Your Email">
+                    <input type="image" src="images/sbcr-btn.jpg" class="subsribe-img" alt="Subscribe">
+                </div>
+            </div>
+        </div>
+        
+        <div class="widget">
+        	<img src="images/banner.jpg" alt="Advertisement for a PSD wireframing kit">
+        </div>
+    </aside>
+    
+    <div class="clr"></div>
+    
+    <div class="pager clearfix">
+    	<p class="previous-link">&larr; <a href="#">Previous</a></p>
+        <p class="next-link"><a href="#">Next</a> &rarr;</p>
+    </div>
+</div>
+
+<footer>
+	<div class="center-block-main">
+    	<a href="index.html"><img src="images/logo-ftr.jpg" alt="Blogin"></a>
+        <p>&copy; 2020 Blogin.com  -  All Rights Reserved  -  Arbi Akbulatov</p>
+    </div>
+</footer>
+
+<p class="demo-disclaimer">Educational frontend demo only; not a live service and not affiliated with the original brands or providers. Demo only – please do not enter real personal data.</p>
+<nav class="portfolio-demo-legal" aria-label="Portfolio legal information (German)">
+    <a href="../impressum.html" lang="de">Impressum</a>
+    <a href="../datenschutz.html" lang="de">Datenschutz</a>
+</nav>
+<script src="../assets/demo.js" defer></script>
+</body>
+</html>
