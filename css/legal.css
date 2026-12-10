@@ -1,0 +1,18 @@
+/* Legal pages and footer links only. Existing portfolio and demo styles are unchanged. */
+.portfolio-legal-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
+.site-footer .portfolio-legal-links a { color: #d5f376; }
+.portfolio-legal-links a:hover { text-decoration: underline; }
+.portfolio-demo-legal { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px 24px; padding: 14px 18px; margin: 0; background: #162b2a; color: #d5f376; font: 14px/1.6 system-ui, sans-serif; text-align: center; }
+.portfolio-demo-legal a { color: #d5f376; text-decoration: underline; }
+.portfolio-demo-legal a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.legal-page { min-height: 100vh; display: flex; flex-direction: column; }
+.legal-main { flex: 1; width: min(820px, calc(100% - 36px)); margin-inline: auto; padding-block: 52px 64px; overflow-wrap: anywhere; }
+.legal-main h1 { font-size: clamp(32px, 6vw, 58px); margin-bottom: 24px; }
+.legal-main h2 { font-size: clamp(22px, 3vw, 28px); margin: 32px 0 12px; }
+.legal-main p + p { margin-top: 12px; }
+.legal-main address { font-style: normal; }
+.legal-main ul { padding-left: 22px; }
+.legal-main li + li { margin-top: 5px; }
+.legal-draft { border: 1px solid #bac8b6; background: #e9eee5; border-radius: 6px; padding: 14px 18px; margin-bottom: 28px; }
+.legal-main .legal-date { margin-top: 32px; color: var(--muted); font-size: 14px; }
+.legal-page .footer-inner { flex-wrap: wrap; }
