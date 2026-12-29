@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 	<title>Gift Finder – Gift landing page frontend demo</title>
+	<link rel="icon" href="../favicon.svg" type="image/svg+xml">
 	<meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com https://www.youtube-nocookie.com; form-action 'none'; base-uri 'self'; object-src 'none'">
 	<meta name="viewport" content="initial-scale=1.0, width=device-width">
@@ -13,25 +14,26 @@
     <meta name="description" content="Responsive gift finder landing page built with HTML and SCSS.">
     <link rel="stylesheet" href="../assets/demo.css">
     <link rel="stylesheet" href="../css/legal.css">
+    <link rel="stylesheet" href="css/demo.css">
 </head>
 <body>
 <a class="demo-skip" href="#demo-main">Skip to content</a>
 <div class="container">
-	<div class="header__wrap">
+	<div class="header__wrap" id="top" tabindex="-1">
 		<header class="header">
-			<a href="#">
+			<a href="#top" aria-label="Gift Finder home">
 				<img src="img/logo.svg" alt="Gift Finder" class="header__logo">
 			</a>
 			<nav>
 				<ul class="header__nav">
-					<li><a href="#">Home</a></li>
-					<li><a href="#">About Us</a></li>
-					<li><a href="#">Services</a></li>
-					<li><a href="#">Blogs</a></li>
+					<li><a href="#top">Home</a></li>
+					<li><a href="#about">About Us</a></li>
+					<li><a href="#occasions">Services</a></li>
+					<li><a href="#blogs">Blogs</a></li>
 				</ul>
 			</nav>
 			<div class="header__buttons">
-				<a href="#" class="header__finder">Gift Finder</a>
+				<button type="button" class="header__finder" aria-haspopup="dialog" aria-controls="finder-demo">Gift Finder<span class="demo-sr-only"> (demo)</span></button>
 			</div>
 		</header>
 	</div>
@@ -41,19 +43,18 @@
 			<div class="about__find">
 				<div>
 					<h1>Find a gift for your wife or girlfriend</h1>
-					<p>Struggling to find a gift for your wife or girlfriend?
-						No problem!</p>
-					<p><a href="#" class="btn-orange">Find gift now</a></p>	
+					<p>What would make her smile? Start with a moment you’ve shared.</p>
+					<p><a href="#occasions" class="btn-orange">View occasions</a></p>
 				</div>
 			</div>
 			<div class="about__img-right">
 				<img src="img/about-right.jpg" alt="Smiling couple outdoors">
 			</div>
-			<div class="about__work">
+			<div class="about__work" id="about" tabindex="-1">
 				<div>
-					<h2>How we work</h2>
-					<p>We’ve actually already asked hundreds of women what they want, and made a database with the results. All you have to do is take our short survey that only takes seconds, and our proprietary algorithm will match you with a few perfect gift options.</p>
-					<p><a href="#" class="btn-tranparent-orange">Learn More</a></p>	
+					<h2>Our approach</h2>
+					<p>A thoughtful gift starts with a detail only you know. Think of a favourite song, a place you love or a story you still laugh about. This portfolio demo explores four occasions for giving.</p>
+					<p><a href="#occasions" class="btn-tranparent-orange">View occasions</a></p>
 				</div>
 			</div>
 			<div class="about__img-left">
@@ -61,38 +62,38 @@
 			</div>
 		</div>
 	</div>
-	<section class="gifts_wrap">
+	<section class="gifts_wrap" id="occasions" tabindex="-1">
 		<div class="gifts wrap">
 			<h2 class="centered">Gifts for all Occasions</h2>
-			<p>“Try our web app to find the best gifts for all occasions”</p>
+			<p>Four occasions to celebrate someone special.</p>
 		
 			<div class="gifts__blocks">
 				<article class="gifts__items">
 					<img src="img/gifts1.png" alt="" loading="lazy">
 					<div class="gifts__items-txt">  
 						<h3>Birthday</h3>
-						<p><a href="#">See More ›</a></p>
+						<p><button type="button" aria-haspopup="dialog" aria-controls="occasion-demo" aria-label="See More about Birthday (demo)">See More ›</button></p>
 					</div>
 				</article>
 				<article class="gifts__items">
 					<img src="img/gifts2.png" alt="" loading="lazy">
 					<div class="gifts__items-txt">  
 						<h3>Anniversary</h3>
-						<p><a href="#">See More ›</a></p>
+						<p><button type="button" aria-haspopup="dialog" aria-controls="occasion-demo" aria-label="See More about Anniversary (demo)">See More ›</button></p>
 					</div>
 				</article>
 				<article class="gifts__items">
 					<img src="img/gifts3.png" alt="" loading="lazy">
 					<div class="gifts__items-txt">  
 						<h3>Valentine's Day</h3>
-						<p><a href="#">See More ›</a></p>
+						<p><button type="button" aria-haspopup="dialog" aria-controls="occasion-demo" aria-label="See More about Valentine's Day (demo)">See More ›</button></p>
 					</div>
 				</article>
 				<article class="gifts__items">
 					<img src="img/gifts4.png" alt="" loading="lazy">
 					<div class="gifts__items-txt">  
 						<h3>Christmas</h3>
-						<p><a href="#">See More ›</a></p>
+						<p><button type="button" aria-haspopup="dialog" aria-controls="occasion-demo" aria-label="See More about Christmas (demo)">See More ›</button></p>
 					</div>
 				</article>
 			</div>
@@ -101,19 +102,19 @@
 	<section class="signup__wrap">
 		<div class="signup wrap">
 			<div class="signup__txt">
-				<h2>Ready to get started?</h2>
-				<p>Sign up or contact us</p>
+				<h2>What’s coming up?</h2>
+				<p>Start with the occasion.</p>
 			</div>
 			<div class="signup-btn">
-				<a href="#" class="btn-black">Find gift now</a>
-				<a href="#" class="btn-transparent-black">how it works</a>
+				<a href="#occasions" class="btn-black">View occasions</a>
+				<a href="#about" class="btn-transparent-black">Our approach</a>
 			</div>
 		</div>
 	</section>
-	<section class="posts__wrap">
+	<section class="posts__wrap" id="blogs" tabindex="-1">
 		<div class="posts wrap">
-			<h2 class="centered">Our Best Blogs Ever</h2>
-			<p>“Try our blog to find the best tips and tricks to select your gift”</p>
+			<h2 class="centered">The Gift Journal</h2>
+			<p>Three sample previews about the little things that make a gift personal.</p>
 
 			<div class="posta__block">
 				<article class="posts__big">
@@ -121,22 +122,20 @@
 						<img src="img/posts.png" alt="Bride and groom outdoors" loading="lazy">
 					</div>
 					<div class="posts__big-txt">
-						<p class="posts-autor">Mr. John Doe</p>
-						<h2>The best way to wish your wife</h2>
-						<p class="posts__big-read"><a href="#">Read More</a></p>
+						<p class="posts-autor">Featured preview</p>
+						<h2>A wedding day to remember</h2>
+						<p class="posts__big-read"><button type="button" aria-haspopup="dialog" aria-controls="article-demo" aria-label="Read More about wedding memories (demo)">Read More</button></p>
 					</div>
 				</article>
 				<article class="poats__item posts-left">
-					<h2>Database to find the gifts for 
-						your girlfriend</h2>
-					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore...</p>
-					<p class="posts__item-read"><a href="#">Read More</a></p>
+					<h2>A birthday in photos</h2>
+					<p>Pick a photo from each year you’ve known her. On the back, write what you remember about that day.</p>
+					<p class="posts__item-read"><button type="button" aria-haspopup="dialog" aria-controls="article-demo" aria-label="Read More about birthday photos (demo)">Read More</button></p>
 				</article>
 				<article class="poats__item posts-right">
-					<h2>Database to find the gifts for 
-						your girlfriend</h2>
-					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore...</p>
-					<p class="posts__item-read"><a href="#">Read More</a></p>
+					<h2>An anniversary mixtape</h2>
+					<p>Start with the song you played on your first road trip. Add a track for each year since.</p>
+					<p class="posts__item-read"><button type="button" aria-haspopup="dialog" aria-controls="article-demo" aria-label="Read More about the anniversary mixtape (demo)">Read More</button></p>
 				</article>
 			</div>
 		</div>
@@ -146,15 +145,15 @@
 		<footer class="footer wrap">
 			<nav>
 				<ul class="footer__nav">
-					<li><a href="#">Home</a></li>
-					<li><a href="#">About Us</a></li>
-					<li><a href="#">Services</a></li>
-					<li><a href="#">Blogs</a></li>
+					<li><a href="#top">Home</a></li>
+					<li><a href="#about">About Us</a></li>
+					<li><a href="#occasions">Services</a></li>
+					<li><a href="#blogs">Blogs</a></li>
 				</ul>
 			</nav>
 			<div class="footer__hr"></div>
 			<div class="footer_copy">
-				<p>© 2022 — 2024 Privacy — Terms</p>
+				<p>© 2022 — 2024 Gift Finder · Portfolio demo</p>
 			</div>
 		</footer>
 	</section>
@@ -165,6 +164,22 @@
     <a href="../impressum.html" lang="de">Impressum</a>
     <a href="../datenschutz.html" lang="de">Datenschutz</a>
 </nav>
+<dialog id="finder-demo" aria-labelledby="finder-title" aria-describedby="finder-message">
+    <h2 id="finder-title">Gift Finder · Demo</h2>
+    <p id="finder-message">This portfolio demo shows four occasions. It doesn’t search for gifts or make personal recommendations.</p>
+    <button type="button">Close</button>
+</dialog>
+<dialog id="occasion-demo" aria-labelledby="occasion-title" aria-describedby="occasion-message">
+    <h2 id="occasion-title">Sample occasion</h2>
+    <p id="occasion-message">This card is an example. There’s no product list for this occasion.</p>
+    <button type="button">Close</button>
+</dialog>
+<dialog id="article-demo" aria-labelledby="article-title" aria-describedby="article-message">
+    <h2 id="article-title">Article preview</h2>
+    <p id="article-message">This is a sample from the Gift Journal. Only the preview is available in this demo.</p>
+    <button type="button">Close</button>
+</dialog>
+<script src="js/demo.js" defer></script>
 <script src="../assets/demo.js" defer></script>
 </body>
 </html>

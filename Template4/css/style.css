@@ -79,9 +79,24 @@ a:hover{
 .menu{
     display: flex; flex-wrap: wrap;
 }
-.menu li a{
+button[aria-haspopup="dialog"]{
+    background: transparent;
+    cursor: pointer;
+}
+.menu button, .posibilities-block-txt button, .download-app button{
+    border: 0;
+    padding: 0;
+    color: #ED4C5C;
+}
+.posibilities-block-txt button:hover, .transparent-btn:hover{
+    text-decoration: underline;
+}
+.menu li a, .menu li button{
     padding: 10px; color: #fff; text-transform: uppercase; font-weight: 500; text-decoration: none;
     font-size: 0.875rem;
+}
+.menu li button{
+    padding-block: 0;
 }
 .transparent-btn{
     padding: 10px 30px; color: #fff; font-size: 0.875rem; text-transform: uppercase;
@@ -190,8 +205,24 @@ a:hover{
 .download-app{
     display: flex; margin-top: 3rem;
 }
-.download-app a{
+.download-app button{
     margin-right: 1rem;
+}
+dialog{
+    width: min(28rem, 90%);
+    padding: 1.5rem;
+    border: 0;
+    border-radius: 8px;
+    color: #222;
+}
+dialog::backdrop{
+    background: rgba(0,0,0,.5);
+}
+dialog p{
+    margin: 1rem 0;
+}
+.header-wrap :focus-visible, .download-app button:focus-visible{
+    outline-color: white;
 }
 
 .contact-wrap{
@@ -298,7 +329,7 @@ a:hover{
 
 @media (max-width:600px){
     .header-content h1{
-        font-size: 3rem;
+        font-size: min(3rem, 10vw);
     }
     .header-content h2{
         font-size: 1.125rem;
@@ -324,6 +355,9 @@ a:hover{
     }
 }
 @media (max-width:375px){
+    .header-top-button .transparent-btn{
+        padding-inline: 12px;
+    }
     .header-content h1{
         font-size: 2rem;
     }

@@ -13,9 +13,10 @@ menuToggle.addEventListener('click', () => {
 });
 
 mainMenu.addEventListener('click', (event) => {
-    if (mobileMenu.matches && event.target.closest('a')) {
+    if (mobileMenu.matches && event.target.closest('a, button')) {
         setMenu(false);
-        menuToggle.focus();
+        // A link moves focus to its destination. Dialogs need a visible return target.
+        if (event.target.closest('button')) menuToggle.focus();
     }
 });
 

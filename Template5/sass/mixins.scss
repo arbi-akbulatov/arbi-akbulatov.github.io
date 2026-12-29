@@ -45,7 +45,7 @@
 }
 
 @function px-to-rem($size, $basicSize: 16px) {
-  @return $size / $basicSize#{rem};
+  @return ($size / $basicSize) * 1rem;
 }
 
 @mixin dynamicText($minSizePercent, $maxSize, $minSize, $minWidthPx, $maxWidth, $minWidth) {

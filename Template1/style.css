@@ -114,6 +114,13 @@ header{
 	.manu li a:hover{
 		color:#58c93a; border-bottom:3px solid #58c93a;
 	}
+	.manu li a:focus-visible{
+		outline:2px solid #58c93a; outline-offset:-4px;
+	}
+	#portfolio-note{
+		clear:both; text-align:right; color:#e1e0e0; font-size:.8125rem;
+		padding:8px 12px 12px; line-height:1.4;
+	}
 .content{
 	border-right:1px solid #e1e0e0; border-left:1px solid #e1e0e0;
 }
@@ -127,14 +134,7 @@ main{
 		font-size:0; background:none; margin-bottom:10px; position:relative;
 	}
 	.publish{
-		font-size:13px; background:rgba(0,0,0,0.6); color:#fff; position:absolute; bottom:-60px; padding:10px 20px; width:100%; box-sizing: border-box; 
-		-webkit-transition: bottom 0.1s linear;
-		-moz-transition: bottom 0.1s linear;
-		-o-transition: bottom 0.1s linear;
-		transition: bottom 0.1s linear;
-	}
-	article>header:hover .publish{
-		bottom:0;
+		font-size:13px; background:rgba(0,0,0,0.6); color:#fff; position:absolute; bottom:0; padding:10px 20px; width:100%; box-sizing:border-box;
 	}
 	article>h2{
 		font-size:1.75em; text-transform:uppercase; font-weight:600; line-height:1.1; margin:0 0 40px 20px; color:#4f4e4e;
@@ -142,14 +142,17 @@ main{
 	article>p{
 		margin:0 0 20px 20px; line-height:1.3;
 	}
-	a.more{
+	button{
+		background:none; border:0; padding:0; font:inherit; color:inherit; cursor:pointer;
+	}
+	.more{
 		border:2px solid #c2c2c2; color:#c2c2c2; padding:7px 20px; display:inline-block; border-radius:20px; text-decoration:none;
 		-webkit-transition:all 0.1s linear;
 		-moz-transition:all 0.1s linear;
 		-o-transition:all 0.1s linear;
 		transition:all 0.1s linear;
 	}
-	a:hover.more{
+	.more:hover, .more:focus-visible{
 		color:#339933; border-color:#339933;
 	}
 aside{
@@ -167,9 +170,17 @@ aside{
 	.widget>nav{
 		margin:0 0 0 20px;
 	}
+	.widget nav button{
+		color:#339933; text-decoration:underline; min-height:24px;
+	}
+	.widget nav button:hover{ text-decoration:none; }
+	.widget-note, .widget .demo-form-status{
+		font-size:.875rem; line-height:1.4; margin:0 12px 12px 20px;
+	}
+	.widget .demo-form-status{ margin-top:8px; }
 	
 	.subsrcibe{
-		position:relative; width:100%; height:48px;
+		position:relative; width:100%; padding-top:48px;
 	}
 	.subsribe-input{
 		color:#b9b9b9; font-size:0.75em; width:100%; border:1px solid #e1e0e0; padding:15px 50px 15px 20px; box-sizing:border-box; position:absolute; top:0; left:0; border-right:none;
@@ -180,19 +191,20 @@ aside{
 	
 	.pager{
 		border-top:1px solid #e1e0e0; font-size:1.125em; text-transform:uppercase; font-weight:600; padding:30px;
+		display:flex; align-items:center; justify-content:space-between;
 	}
-		.pager a{
-			color:#818181; text-decoration:none;
-		}
-		.pager a:hover{
-			text-decoration:underline;
-		}
-		.previous-link{
-			float:left;
-		}
-		.next-link{
-			float:right;
-		}
+	.pager button:disabled{
+		color:#818181; text-transform:inherit; cursor:not-allowed;
+	}
+	.pager span{ font-size:.8125rem; }
+dialog{
+	box-sizing:border-box; width:min(90%, 26rem); padding:24px;
+	border:0; border-top:3px solid #58c93a; color:#4f4e4e;
+}
+dialog::backdrop{ background:rgba(0,0,0,.5); }
+dialog h2{ font-weight:600; font-size:1.25rem; }
+dialog p{ margin:16px 0; line-height:1.5; }
+dialog button{ border:2px solid #339933; border-radius:20px; padding:7px 20px; }
 
 footer{
 	background:#f8f8f8; border-top:1px solid #e1e0e0; text-align:center; font-size:0.8125em; padding:50px 0;
@@ -223,9 +235,12 @@ footer{
 		float:none; margin:10px auto; display:block;
 	}
 	.manu{
-		float:none; width:100%;
+		float:none; width:100%; display:flex; justify-content:space-evenly; flex-wrap:wrap;
 	}
 	.manu li a{
-		padding:10px 35px;
+		padding:12px 6px;
 	}
+	#portfolio-note{ text-align:center; }
+	.pager{ padding:24px 10px; font-size:.875rem; }
+	.pager span{ font-size:.75rem; }
 }

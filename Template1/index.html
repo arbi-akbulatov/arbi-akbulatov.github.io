@@ -7,6 +7,7 @@
 <link rel="stylesheet" type="text/css" href="style.css" />
 
 <title>Blogin – Blog frontend demo</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
     <meta name="description" content="Responsive blog layout with article cards, sidebar and navigation.">
     <link rel="stylesheet" href="../assets/demo.css">
     <link rel="stylesheet" href="../css/legal.css">
@@ -17,14 +18,15 @@
 <header>
 	<div class="center-block-main">
     	<a href="index.html"><img src="images/logo.jpg" alt="Blogin" class="logo"></a>
-        <nav>
+        <nav aria-label="Main navigation">
         	<ul class="manu">
-            	<li><a href="#">Journal</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Work</a></li>
-                <li><a href="#">Contact</a></li>
+                <li><a href="#demo-main">Journal</a></li>
+                <li><a href="../index.html#profil" aria-describedby="portfolio-note">About</a></li>
+                <li><a href="../index.html#projekte" aria-describedby="portfolio-note">Work</a></li>
+                <li><a href="../index.html#kontakt" aria-describedby="portfolio-note">Contact</a></li>
             </ul>
-        </nav> 
+            <p id="portfolio-note">About, Work and Contact lead to Arbi Akbulatov’s personal portfolio (in German).</p>
+        </nav>
     </div>
 </header>
 
@@ -34,43 +36,44 @@
     	<article>
         	<header>
             	<img src="images/img1.jpg" alt="Person jumping in a rocky mountain landscape">
-                <p class="publish">Published by Arbi Akbulatov 01.01.2020</p>
+                <p class="publish">Sample article · Mountain landscape</p>
             </header>
             <h2>Duis aute irure dolor in henderit in voluptate.</h2>
             <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipop ex ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
 
 <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur...</p>
-			<p><a href="#" class="more">Continue Reading</a></p>
+			<p><button type="button" class="more" aria-haspopup="dialog" aria-controls="article-demo">Continue Reading<span class="demo-sr-only"> – Mountain landscape (demo)</span></button></p>
         </article>
         
         <article>
         	<header>
             	<img src="images/img2.jpg" alt="Woman standing between rocks by a lake">
-                <p class="publish">Published by Andrey Bernackiy 01.05.2020</p>
+                <p class="publish">Sample article · By the lake</p>
             </header>
             <h2>Duis aute irure dolor in henderit in voluptate.</h2>
             <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipop ex ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
 
 <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur...</p>
-			<p><a href="#" class="more">Continue Reading</a></p>
+			<p><button type="button" class="more" aria-haspopup="dialog" aria-controls="article-demo">Continue Reading<span class="demo-sr-only"> – By the lake (demo)</span></button></p>
         </article>
     </main>
     <aside>
     	<div class="widget">
         	<h2>Search</h2>
-            <div role="group" data-demo-form aria-label="Demo only – please do not enter real personal data.">
-            	<input type="search" class="search" placeholder="What are you looking for?" aria-label="What are you looking for?"> 
+            <p class="widget-note" id="search-note">Demo only. Search is unavailable. Please do not enter real personal data.</p>
+            <div role="group" data-demo-form aria-label="Demo search">
+                <input type="search" class="search" autocomplete="off" placeholder="What are you looking for?" aria-label="What are you looking for?" aria-describedby="search-note">
             </div>
         </div>
         
         <div class="widget">
         	<h2>categories</h2>
-            <nav>
+            <nav aria-label="Demo categories">
             	<ul>
-                	<li><a href="#">Weekend</a></li>
-                    <li><a href="#">Nature</a></li>
-                    <li><a href="#">Work</a></li>
-                    <li><a href="#">Holiday</a></li>
+                    <li><button type="button" aria-haspopup="dialog" aria-controls="category-demo">Weekend</button></li>
+                    <li><button type="button" aria-haspopup="dialog" aria-controls="category-demo">Nature</button></li>
+                    <li><button type="button" aria-haspopup="dialog" aria-controls="category-demo">Work</button></li>
+                    <li><button type="button" aria-haspopup="dialog" aria-controls="category-demo">Holiday</button></li>
                 </ul>
             </nav>
         </div>
@@ -78,9 +81,10 @@
         <div class="widget">
         	<h2>Stay Tuned.</h2>
             
+            <p class="widget-note" id="newsletter-note">Newsletter demo only. Please do not enter a real email address or other personal data. No subscription will be created.</p>
             <div class="subsrcibe">
                 <div role="group" data-demo-form aria-label="Demo only – please do not enter real personal data.">
-                    <input type="email" placeholder="Your Email" class="subsribe-input" aria-label="Your Email">
+                    <input type="email" autocomplete="off" placeholder="Your Email" class="subsribe-input" aria-label="Your Email" aria-describedby="newsletter-note">
                     <input type="image" src="images/sbcr-btn.jpg" class="subsribe-img" alt="Subscribe">
                 </div>
             </div>
@@ -93,10 +97,11 @@
     
     <div class="clr"></div>
     
-    <div class="pager clearfix">
-    	<p class="previous-link">&larr; <a href="#">Previous</a></p>
-        <p class="next-link"><a href="#">Next</a> &rarr;</p>
-    </div>
+    <nav class="pager" aria-label="Pagination">
+        <button type="button" disabled>&larr; Previous</button>
+        <span>Page 1 of 1</span>
+        <button type="button" disabled>Next &rarr;</button>
+    </nav>
 </div>
 
 <footer>
@@ -111,6 +116,17 @@
     <a href="../impressum.html" lang="de">Impressum</a>
     <a href="../datenschutz.html" lang="de">Datenschutz</a>
 </nav>
+<dialog id="article-demo" aria-labelledby="article-title" aria-describedby="article-message">
+    <h2 id="article-title">Sample article</h2>
+    <p id="article-message">This portfolio demo shows a preview layout. There is no full article to read.</p>
+    <button type="button">Close</button>
+</dialog>
+<dialog id="category-demo" aria-labelledby="category-title" aria-describedby="category-message">
+    <h2 id="category-title">Sample category</h2>
+    <p id="category-message">This portfolio demo shows example categories. Selecting one does not filter the previews.</p>
+    <button type="button">Close</button>
+</dialog>
+<script src="js/blog-demo.js" defer></script>
 <script src="../assets/demo.js" defer></script>
 </body>
 </html>
