@@ -147,6 +147,36 @@ header{
 		max-width:1170px; margin:-19px auto 0 auto; position:relative; top:-15px;
 	}
 
+@media (prefers-reduced-motion: reduce) {
+    /* Avoid a delayed frame from the shared transition duration. */
+    .my-slider .unslider-wrap { transition-property: none; }
+}
+
+/* Keep the original dots, with a larger button and a visible focus ring. */
+.unslider .unslider-nav ol li {
+    position: relative;
+    overflow: visible;
+    margin: 0 6px;
+}
+.unslider-nav button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+.unslider .download-btn:focus-visible,
+.unslider-nav button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 1px;
+    box-shadow: 0 0 0 5px #142438;
+}
+
 .block3-section{
 	background:#f9f9f9; border-bottom:1px solid #e7e7e7; padding:30px 0 50px 0;
 }
