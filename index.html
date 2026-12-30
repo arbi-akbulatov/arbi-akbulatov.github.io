@@ -4,245 +4,272 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Arbi Akbulatov – Webentwickler (M.Sc. Informatik). Berufliche Referenzen, Frontend-Projekte, technische Kenntnisse und Erfahrung in Webdesign und CMS-Entwicklung.">
-    <title>Arbi Akbulatov – Webdesign &amp; Development</title>
+    <title>Arbi Akbulatov – Webentwickler für Frontend &amp; CMS</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Arbi Akbulatov – Webdesign &amp; Development">
+    <meta property="og:title" content="Arbi Akbulatov – Webentwickler für Frontend &amp; CMS">
     <meta property="og:description" content="Webentwickler (M.Sc. Informatik) – berufliche CMS-Referenzen und individuelle Frontend-Projekte.">
     <meta property="og:locale" content="de_DE">
-    <link rel="stylesheet" href="css/legal.css">
+    <script defer src="assets/navigation.js"></script>
 </head>
-<body>
-    <a class="skip-link" href="#main">Zum Inhalt springen</a>
-    <header class="site-header">
-        <div class="wrap header-inner">
-            <a class="brand" href="#start"><span class="brand-mark" aria-hidden="true">AA</span> Arbi Akbulatov</a>
-            <nav aria-label="Hauptnavigation">
-                <ul class="nav-list">
-                    <li><a href="#referenzen">CMS-Projekte</a></li>
-                    <li><a href="#projekte">Frontend</a></li>
-                    <li><a href="#profil">Profil</a></li>
-                    <li><a href="#kenntnisse">Kenntnisse</a></li>
-                    <li><a href="#werdegang">Werdegang</a></li>
-                    <li><a href="#kontakt">Kontakt</a></li>
-                </ul>
+<body id="start">
+    <a class="skip" href="#main">Zum Inhalt springen</a>
+    <header>
+        <div class="wrap bar">
+            <a class="brand" href="#start"><svg width="44" height="36" viewBox="0 0 44 36" aria-hidden="true"><path fill="currentColor" d="M0 33 14 3h7L7 33zm14 0L28 3h3l13 30h-8l-7-16-7 16z"/></svg>Arbi Akbulatov</a>
+            <button id="menu" aria-controls="nav" aria-expanded="false" hidden>Menü</button>
+            <nav id="nav" aria-label="Hauptnavigation">
+                <a href="#referenzen">CMS-Projekte</a>
+                <a href="#projekte">Frontend</a>
+                <a href="#profil">Profil</a>
+                <a href="#kenntnisse">Kenntnisse</a>
+                <a href="#werdegang">Werdegang</a>
+                <a class="cta" href="#kontakt">Kontakt</a>
             </nav>
         </div>
     </header>
     <main id="main">
-        <section class="hero" id="start">
-            <div class="wrap hero-inner">
-                <div>
-                    <p class="eyebrow hero-label">Portfolio / Webentwicklung</p>
-                    <h1>Web Design<br><span>&amp; Development.</span></h1>
-                    <p class="hero-description intro-long">Ich bin Webentwickler mit einem Masterabschluss in Informatik. Bei audimax MEDIEN in Nürnberg habe ich über sechs Jahre als Werkstudent Websites entwickelt und gepflegt. Meine Schwerpunkte liegen in der responsiven Frontend-Entwicklung sowie in TYPO3 und WordPress.</p>
-                    <div class="mobile-profile">
-                        <dl aria-label="Kurzprofil">
-                            <div><dt>Informatik</dt><dd>M.Sc.</dd></div>
-                            <div><dt>bei audimax MEDIEN</dt><dd>6+ Jahre</dd></div>
-                        </dl>
-                        <p class="hero-description">Bei audimax MEDIEN in Nürnberg habe ich als Werkstudent Websites entwickelt und gepflegt. Meine Schwerpunkte liegen in der responsiven Frontend-Entwicklung sowie in TYPO3 und WordPress.</p>
+        <section class="hero">
+            <div class="wrap intro">
+                <div class="copy">
+                    <span class="location"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22S4 14 4 9a8 8 0 1116 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="2.7"/></svg>Nürnberg, Deutschland</span>
+                    <h1>Webentwickler für Frontend &amp; CMS</h1>
+                    <p>Ich bin Webentwickler mit einem Masterabschluss in Informatik. Bei audimax MEDIEN in Nürnberg habe ich über sechs Jahre als Werkstudent Websites entwickelt und gepflegt. Meine Schwerpunkte liegen in der responsiven Frontend-Entwicklung sowie in TYPO3 und WordPress.</p>
+                    <div class="links">
+                        <a class="button" href="#referenzen">CMS-Projekte</a>
+                        <a class="button plain" href="#projekte">Frontend-Demos</a>
                     </div>
-                    <a class="button" href="#referenzen">Projekte entdecken <span aria-hidden="true">↓</span></a>
                 </div>
-                <aside class="hero-note" aria-label="Kurzprofil">
-                    <span class="hero-note-number">12</span>
-                    <p>Ausgewählte Webprojekte</p>
-                    <div class="hero-note-line"></div>
-                    <p class="hero-note-small">M.Sc. Informatik<br>6+ Jahre Berufspraxis<br>Frontend · WordPress · TYPO3</p>
-                </aside>
+                <figure class="devices" aria-label="Gift Finder als Desktop- und Smartphone-Ansicht">
+                    <div class="orb"></div>
+                    <div class="browser">
+                        <i></i><img width="1320" height="880" alt="Gift Finder am Desktop" src="images/project-5.webp">
+                    </div>
+                    <img class="phone" width="390" height="844" alt="Mobile Version derselben Demo" src="images/project-5-mobile.webp">
+                </figure>
             </div>
         </section>
-        <section class="section references" id="referenzen">
+        <section id="referenzen" class="section portfolio">
             <div class="wrap">
-                <p class="eyebrow">01 / Berufliche Referenzen</p>
                 <div class="section-heading">
                     <h2>CMS-Projekte</h2>
-                    <p>Ausgewählte Webseiten, die ich eigenständig oder im Rahmen meiner Tätigkeit bei audimax MEDIEN im Team umgesetzt habe.</p>
+                    <p>Ein WordPress-Kundenprojekt und sechs TYPO3-Websites aus meiner Zeit bei audimax MEDIEN. Vier davon habe ich eigenständig entwickelt, an zwei weiteren im Team mitgearbeitet.</p>
                 </div>
-                <h3 class="group-title">WordPress</h3>
-                <div class="project-grid wordpress-grid">
-                    <article class="project-card reference-card">
-                        <div class="reference-top"><span>WordPress · Kundenprojekt</span><span>01</span></div>
-                        <a class="project-image" href="https://barbara-martin.de/" target="_blank" rel="noopener noreferrer" aria-label="Barbara Martin – Webseite in neuem Tab öffnen">
-                            <img src="images/cms-barbara-martin.webp" alt="Desktop-Ansicht von Barbara Martin" loading="lazy" width="600" height="400">
+                <div class="works">
+                    <article>
+                        <a class="work" href="https://barbara-martin.de/" target="_blank" rel="noopener noreferrer" aria-labelledby="name0 action0">
+                            <div class="shot">
+                                <img src="images/cms-barbara-martin.webp" width="600" height="400" loading="lazy" alt="Desktop-Ansicht von Barbara Martin">
+                            </div>
+                            <div class="detail">
+                                <div class="role">
+                                    WordPress · Kundenprojekt
+                                </div>
+                                <h3 id="name0">Barbara Martin</h3>
+                                <p><strong>Mein Beitrag:</strong> Eigenständige Umsetzung einer responsiven Kundenwebseite auf Basis von WordPress.</p>
+                                <ul class="tags" aria-label="Technologien"><li>WordPress</li></ul>
+                                <span class="action" id="action0">Webseite ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></span>
+                            </div>
                         </a>
-                        <div class="project-body">
-                            <p class="eyebrow project-type">Eigenständige Umsetzung</p>
-                            <h3>Barbara Martin</h3>
-                            <p><strong>Mein Beitrag:</strong> Eigenständige Umsetzung einer responsiven Kundenwebseite auf Basis von WordPress.</p>
-                            <ul class="tags" aria-label="Technologien"><li>WordPress</li></ul>
-                            <a class="project-link" href="https://barbara-martin.de/" target="_blank" rel="noopener noreferrer">Webseite ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></a>
-                        </div>
                     </article>
-                </div>
-                <h3 class="group-title">TYPO3 · Eigenständige Entwicklung</h3>
-                <div class="project-grid reference-grid">
-                    <article class="project-card reference-card">
-                        <div class="reference-top"><span>TYPO3 · audimax MEDIEN</span><span>02</span></div>
-                        <a class="project-image" href="https://web.archive.org/web/20220122222334/https://www.frauen-mint-award.de/" target="_blank" rel="noopener noreferrer" aria-label="Frauen-MINT-Award – Webseite in neuem Tab öffnen">
-                            <img src="images/cms-frauen-mint-award.webp" alt="Historische Ansicht von Frauen-MINT-Award" loading="lazy" width="600" height="400">
+                    <article>
+                        <a class="work" href="https://web.archive.org/web/20220122222334/https://www.frauen-mint-award.de/" target="_blank" rel="noopener noreferrer" aria-labelledby="name1 action1">
+                            <div class="shot">
+                                <img src="images/cms-frauen-mint-award.webp" width="600" height="400" loading="lazy" alt="Historische Ansicht von Frauen-MINT-Award">
+                            </div>
+                            <div class="detail">
+                                <div class="role">
+                                    TYPO3 · audimax MEDIEN · Eigenständige Entwicklung
+                                </div>
+                                <h3 id="name1">Frauen-MINT-Award</h3>
+                                <p><strong>Mein Beitrag:</strong> Eigenständige Entwicklung der TYPO3-Webseite mit Fluid-Templates und TypoScript.</p>
+                                <ul class="tags" aria-label="Technologien"><li>TYPO3</li><li>Fluid</li><li>TypoScript</li></ul>
+                                <span class="action" id="action1">Archivversion ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></span>
+                            </div>
                         </a>
-                        <div class="project-body">
-                            <p class="eyebrow project-type">Eigenständige Entwicklung</p>
-                            <h3>Frauen-MINT-Award</h3>
-                            <p><strong>Mein Beitrag:</strong> Eigenständige Entwicklung der TYPO3-Webseite mit Fluid-Templates und TypoScript.</p>
-                            <ul class="tags" aria-label="Technologien"><li>TYPO3</li><li>Fluid</li><li>TypoScript</li></ul>
-                            <a class="project-link" href="https://web.archive.org/web/20220122222334/https://www.frauen-mint-award.de/" target="_blank" rel="noopener noreferrer">Archivversion ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></a>
-                        </div>
                     </article>
-                    <article class="project-card reference-card">
-                        <div class="reference-top"><span>TYPO3 · audimax MEDIEN</span><span>03</span></div>
-                        <a class="project-image" href="https://web.archive.org/web/20220121020325/https://www.mint-minded-company.de/" target="_blank" rel="noopener noreferrer" aria-label="MINT-minded Company – Webseite in neuem Tab öffnen">
-                            <img src="images/cms-mint-minded-company.webp" alt="Historische Ansicht von MINT-minded Company" loading="lazy" width="600" height="400">
+                    <article>
+                        <a class="work" href="https://web.archive.org/web/20220121020325/https://www.mint-minded-company.de/" target="_blank" rel="noopener noreferrer" aria-labelledby="name2 action2">
+                            <div class="shot">
+                                <img src="images/cms-mint-minded-company.webp" width="600" height="400" loading="lazy" alt="Historische Ansicht von MINT-minded Company">
+                            </div>
+                            <div class="detail">
+                                <div class="role">
+                                    TYPO3 · audimax MEDIEN · Eigenständige Entwicklung
+                                </div>
+                                <h3 id="name2">MINT-minded Company</h3>
+                                <p><strong>Mein Beitrag:</strong> Eigenständige Entwicklung der damaligen TYPO3-Webseite mit Fluid-Templates und TypoScript.</p>
+                                <ul class="tags" aria-label="Technologien"><li>TYPO3</li><li>Fluid</li><li>TypoScript</li></ul>
+                                <span class="action" id="action2">Archivversion ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></span>
+                            </div>
                         </a>
-                        <div class="project-body">
-                            <p class="eyebrow project-type">Eigenständige Entwicklung</p>
-                            <h3>MINT-minded Company</h3>
-                            <p><strong>Mein Beitrag:</strong> Eigenständige Entwicklung der damaligen TYPO3-Webseite mit Fluid-Templates und TypoScript.</p>
-                            <ul class="tags" aria-label="Technologien"><li>TYPO3</li><li>Fluid</li><li>TypoScript</li></ul>
-                            <a class="project-link" href="https://web.archive.org/web/20220121020325/https://www.mint-minded-company.de/" target="_blank" rel="noopener noreferrer">Archivversion ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></a>
-                        </div>
                     </article>
-                    <article class="project-card reference-card">
-                        <div class="reference-top"><span>TYPO3 · audimax MEDIEN</span><span>04</span></div>
-                        <a class="project-image" href="https://web.archive.org/web/20220401023344/https://www.mint-award-it.de/" target="_blank" rel="noopener noreferrer" aria-label="MINT-Award IT – Webseite in neuem Tab öffnen">
-                            <img src="images/cms-mint-award-it.webp" alt="Historische Ansicht von MINT-Award IT" loading="lazy" width="600" height="400">
+                    <article>
+                        <a class="work" href="https://web.archive.org/web/20220401023344/https://www.mint-award-it.de/" target="_blank" rel="noopener noreferrer" aria-labelledby="name3 action3">
+                            <div class="shot">
+                                <img src="images/cms-mint-award-it.webp" width="600" height="400" loading="lazy" alt="Historische Ansicht von MINT-Award IT">
+                            </div>
+                            <div class="detail">
+                                <div class="role">
+                                    TYPO3 · audimax MEDIEN · Eigenständige Entwicklung
+                                </div>
+                                <h3 id="name3">MINT-Award IT</h3>
+                                <p><strong>Mein Beitrag:</strong> Eigenständige Entwicklung der TYPO3-Webseite mit Fluid-Templates und TypoScript.</p>
+                                <ul class="tags" aria-label="Technologien"><li>TYPO3</li><li>Fluid</li><li>TypoScript</li></ul>
+                                <span class="action" id="action3">Archivversion ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></span>
+                            </div>
                         </a>
-                        <div class="project-body">
-                            <p class="eyebrow project-type">Eigenständige Entwicklung</p>
-                            <h3>MINT-Award IT</h3>
-                            <p><strong>Mein Beitrag:</strong> Eigenständige Entwicklung der TYPO3-Webseite mit Fluid-Templates und TypoScript.</p>
-                            <ul class="tags" aria-label="Technologien"><li>TYPO3</li><li>Fluid</li><li>TypoScript</li></ul>
-                            <a class="project-link" href="https://web.archive.org/web/20220401023344/https://www.mint-award-it.de/" target="_blank" rel="noopener noreferrer">Archivversion ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></a>
-                        </div>
                     </article>
-                    <article class="project-card reference-card">
-                        <div class="reference-top"><span>TYPO3 · audimax MEDIEN</span><span>05</span></div>
-                        <a class="project-image" href="https://web.archive.org/web/20220331110544/https://www.mint-award-it-sicherheit.de/" target="_blank" rel="noopener noreferrer" aria-label="MINT-Award IT-Sicherheit – Webseite in neuem Tab öffnen">
-                            <img src="images/cms-mint-award-it-sicherheit.webp" alt="Historische Ansicht von MINT-Award IT-Sicherheit" loading="lazy" width="600" height="400">
+                    <article>
+                        <a class="work" href="https://web.archive.org/web/20220331110544/https://www.mint-award-it-sicherheit.de/" target="_blank" rel="noopener noreferrer" aria-labelledby="name4 action4">
+                            <div class="shot">
+                                <img src="images/cms-mint-award-it-sicherheit.webp" width="600" height="400" loading="lazy" alt="Historische Ansicht von MINT-Award IT-Sicherheit">
+                            </div>
+                            <div class="detail">
+                                <div class="role">
+                                    TYPO3 · audimax MEDIEN · Eigenständige Entwicklung
+                                </div>
+                                <h3 id="name4">MINT-Award IT-Sicherheit</h3>
+                                <p><strong>Mein Beitrag:</strong> Eigenständige Entwicklung der TYPO3-Webseite mit Fluid-Templates und TypoScript.</p>
+                                <ul class="tags" aria-label="Technologien"><li>TYPO3</li><li>Fluid</li><li>TypoScript</li></ul>
+                                <span class="action" id="action4">Archivversion ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></span>
+                            </div>
                         </a>
-                        <div class="project-body">
-                            <p class="eyebrow project-type">Eigenständige Entwicklung</p>
-                            <h3>MINT-Award IT-Sicherheit</h3>
-                            <p><strong>Mein Beitrag:</strong> Eigenständige Entwicklung der TYPO3-Webseite mit Fluid-Templates und TypoScript.</p>
-                            <ul class="tags" aria-label="Technologien"><li>TYPO3</li><li>Fluid</li><li>TypoScript</li></ul>
-                            <a class="project-link" href="https://web.archive.org/web/20220331110544/https://www.mint-award-it-sicherheit.de/" target="_blank" rel="noopener noreferrer">Archivversion ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></a>
-                        </div>
                     </article>
-                </div>
-                <h3 class="group-title">TYPO3 · Teamprojekte</h3>
-                <div class="project-grid reference-grid">
-                    <article class="project-card reference-card">
-                        <div class="reference-top"><span>TYPO3 · audimax MEDIEN</span><span>06</span></div>
-                        <a class="project-image" href="https://web.archive.org/web/20200701203832/https://www.audimax.de/" target="_blank" rel="noopener noreferrer" aria-label="audimax.de – Webseite in neuem Tab öffnen">
-                            <img src="images/cms-audimax.webp" alt="Historische Ansicht von audimax.de" loading="lazy" width="600" height="400">
+                    <article>
+                        <a class="work" href="https://web.archive.org/web/20200701203832/https://www.audimax.de/" target="_blank" rel="noopener noreferrer" aria-labelledby="name5 action5">
+                            <div class="shot">
+                                <img src="images/cms-audimax.webp" width="600" height="400" loading="lazy" alt="Historische Ansicht von audimax.de">
+                            </div>
+                            <div class="detail">
+                                <div class="role">
+                                    TYPO3 · audimax MEDIEN · Teamprojekt
+                                </div>
+                                <h3 id="name5">audimax.de</h3>
+                                <p><strong>Mein Beitrag:</strong> Mitarbeit an der Entwicklung der TYPO3-Webseite im Team.</p>
+                                <ul class="tags" aria-label="Technologien"><li>TYPO3</li><li>Frontend</li><li>Teamarbeit</li></ul>
+                                <span class="action" id="action5">Archivversion ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></span>
+                            </div>
                         </a>
-                        <div class="project-body">
-                            <p class="eyebrow project-type">Teamprojekt</p>
-                            <h3>audimax.de</h3>
-                            <p><strong>Mein Beitrag:</strong> Mitarbeit an der Entwicklung der TYPO3-Webseite im Team.</p>
-                            <ul class="tags" aria-label="Technologien"><li>TYPO3</li><li>Frontend</li><li>Teamarbeit</li></ul>
-                            <a class="project-link" href="https://web.archive.org/web/20200701203832/https://www.audimax.de/" target="_blank" rel="noopener noreferrer">Archivversion ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></a>
-                        </div>
                     </article>
-                    <article class="project-card reference-card">
-                        <div class="reference-top"><span>TYPO3 · audimax MEDIEN</span><span>07</span></div>
-                        <a class="project-image" href="https://web.archive.org/web/20221127143336/https://www.audimax-media.de/" target="_blank" rel="noopener noreferrer" aria-label="audimax-media.de – Webseite in neuem Tab öffnen">
-                            <img src="images/cms-audimax-media.webp" alt="Historische Ansicht von audimax-media.de" loading="lazy" width="600" height="400">
+                    <article>
+                        <a class="work" href="https://web.archive.org/web/20221127143336/https://www.audimax-media.de/" target="_blank" rel="noopener noreferrer" aria-labelledby="name6 action6">
+                            <div class="shot">
+                                <img src="images/cms-audimax-media.webp" width="600" height="400" loading="lazy" alt="Historische Ansicht von audimax-media.de">
+                            </div>
+                            <div class="detail">
+                                <div class="role">
+                                    TYPO3 · audimax MEDIEN · Teamprojekt
+                                </div>
+                                <h3 id="name6">audimax-media.de</h3>
+                                <p><strong>Mein Beitrag:</strong> Mitarbeit an der Entwicklung der TYPO3-Webseite im Team.</p>
+                                <ul class="tags" aria-label="Technologien"><li>TYPO3</li><li>Frontend</li><li>Teamarbeit</li></ul>
+                                <span class="action" id="action6">Archivversion ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></span>
+                            </div>
                         </a>
-                        <div class="project-body">
-                            <p class="eyebrow project-type">Teamprojekt</p>
-                            <h3>audimax-media.de</h3>
-                            <p><strong>Mein Beitrag:</strong> Mitarbeit an der Entwicklung der TYPO3-Webseite im Team.</p>
-                            <ul class="tags" aria-label="Technologien"><li>TYPO3</li><li>Frontend</li><li>Teamarbeit</li></ul>
-                            <a class="project-link" href="https://web.archive.org/web/20221127143336/https://www.audimax-media.de/" target="_blank" rel="noopener noreferrer">Archivversion ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></a>
-                        </div>
                     </article>
                 </div>
                 <p class="reference-note">Die TYPO3-Angaben beziehen sich auf meine damalige Entwicklungsarbeit. Verlinkte Webseiten können inzwischen verändert worden sein; soweit vorhanden sind historische Archivversionen verlinkt. In einzelnen Archivansichten können ursprüngliche Bildressourcen oder Seitenelemente fehlen.</p>
             </div>
         </section>
-        <section class="projects section" id="projekte">
+        <section id="projekte" class="section portfolio">
             <div class="wrap">
-                <p class="eyebrow">02 / Arbeitsproben</p>
                 <div class="section-heading">
-                    <h2>Frontend-Projekte</h2>
-                    <p>Eigenständig programmierte Frontend-Projekte mit Schwerpunkt auf responsivem Webdesign und individueller technischer Umsetzung ohne CMS oder Page Builder. Die Demos enthalten keine produktiven Backend-Funktionen.</p>
+                    <h2>Frontend-Demos</h2>
+                    <p>Fünf eigenständig programmierte Arbeitsproben ohne CMS. Die Demos zeigen die Oberfläche und enthalten keine produktiven Backend-Funktionen.</p>
                 </div>
-                <div class="project-grid">
-        <article class="project-card">
-            <a class="project-image" href="Template5/index.html" target="_blank" rel="noopener" aria-label="Gift Finder – Demo in neuem Tab öffnen">
-                <img src="images/project-5.webp" alt="Desktop-Ansicht von Gift Finder" loading="lazy" width="600" height="400">
-            </a>
-            <div class="project-body">
-                <p class="eyebrow project-type">Landingpage · Geschenkideen</p>
-                <h3>Gift Finder</h3>
-                <p>Modulare SCSS-Struktur, responsives Layout und Build-Konfiguration mit Gulp.</p>
-                <ul class="tags" aria-label="Technologien"><li>HTML5</li><li>SCSS</li><li>Flexbox</li><li>CSS Grid</li><li>Gulp</li></ul>
-                <a class="project-link" href="Template5/index.html" target="_blank" rel="noopener">Demo ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></a>
-            </div>
-        </article>
-        <article class="project-card">
-            <a class="project-image" href="Template4/index.html" target="_blank" rel="noopener" aria-label="CloudBudget – Demo in neuem Tab öffnen">
-                <img src="images/project-4.webp" alt="Desktop-Ansicht von CloudBudget" loading="lazy" width="600" height="400">
-            </a>
-            <div class="project-body">
-                <p class="eyebrow project-type">Landingpage · Finanz-App</p>
-                <h3>CloudBudget</h3>
-                <p>Responsives Layout mit Flexbox, Inhaltssektionen und Kontaktformular-Oberfläche.</p>
-                <p>Deutsche Textfassung.</p>
-                <ul class="tags" aria-label="Technologien"><li>HTML5</li><li>CSS3</li><li>Flexbox</li></ul>
-                <a class="project-link" href="Template4/index.html" target="_blank" rel="noopener">Demo ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></a>
-            </div>
-        </article>
-        <article class="project-card">
-            <a class="project-image" href="Template2/index.html" target="_blank" rel="noopener" aria-label="Biruang – Demo in neuem Tab öffnen">
-                <img src="images/project-2.webp" alt="Desktop-Ansicht von Biruang" loading="lazy" width="600" height="400">
-            </a>
-            <div class="project-body">
-                <p class="eyebrow project-type">E-Commerce · Frontend-Demo</p>
-                <h3>Biruang</h3>
-                <p>Produktübersichten, Bildslider und mobile Navigation. Kein echtes Shopsystem.</p>
-                <p><strong>Designgrundlage:</strong> Externe Designvorlage. Eigenständige technische Umsetzung; mobile Navigation und Slider nachträglich überarbeitet.</p>
-                <ul class="tags" aria-label="Technologien"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>jQuery</li></ul>
-                <a class="project-link" href="Template2/index.html" target="_blank" rel="noopener">Demo ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></a>
-            </div>
-        </article>
-        <article class="project-card">
-            <a class="project-image" href="Template3/index.html" target="_blank" rel="noopener" aria-label="Bazinger – Demo in neuem Tab öffnen">
-                <img src="images/project-3.webp" alt="Desktop-Ansicht von Bazinger" loading="lazy" width="600" height="400">
-            </a>
-            <div class="project-body">
-                <p class="eyebrow project-type">Landingpage · App-Präsentation</p>
-                <h3>Bazinger</h3>
-                <p>Responsiver Seitenaufbau mit Slider, Galerie sowie Video- und Kontaktbereich.</p>
-                <p><strong>Mein Beitrag:</strong> Eigenständige technische Umsetzung; responsive CSS-Regeln nachträglich überarbeitet.</p>
-                <ul class="tags" aria-label="Technologien"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>jQuery</li></ul>
-                <a class="project-link" href="Template3/index.html" target="_blank" rel="noopener">Demo ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></a>
-            </div>
-        </article>
-        <article class="project-card">
-            <a class="project-image" href="Template1/index.html" target="_blank" rel="noopener" aria-label="Blogin – Demo in neuem Tab öffnen">
-                <img src="images/project-1.webp" alt="Desktop-Ansicht von Blogin" loading="lazy" width="600" height="400">
-            </a>
-            <div class="project-body">
-                <p class="eyebrow project-type">Blog · Magazin</p>
-                <h3>Blogin</h3>
-                <p>Semantische HTML-Struktur, Artikelübersicht, Sidebar und CSS-Hover-Effekte.</p>
-                <p><strong>Designgrundlage:</strong> Externe Designvorlage. Eigenständige technische Umsetzung.</p>
-                <ul class="tags" aria-label="Technologien"><li>HTML5</li><li>CSS3</li><li>Media Queries</li></ul>
-                <a class="project-link" href="Template1/index.html" target="_blank" rel="noopener">Demo ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></a>
-            </div>
-        </article>
+                <div class="works">
+                    <article>
+                        <a class="work" href="Template5/index.html" target="_blank" rel="noopener" aria-labelledby="name7 action7">
+                            <div class="shot">
+                                <img src="images/project-5.webp" width="1320" height="880" loading="lazy" alt="Desktop-Ansicht von Gift Finder">
+                            </div>
+                            <div class="detail">
+                                <div class="role">
+                                    Landingpage · Geschenkideen
+                                </div>
+                                <h3 id="name7">Gift Finder</h3>
+                                <p>Modulare SCSS-Struktur, responsives Layout und Build-Konfiguration mit Gulp.</p>
+                                <ul class="tags" aria-label="Technologien"><li>HTML5</li><li>SCSS</li><li>Flexbox</li><li>CSS Grid</li><li>Gulp</li></ul>
+                                <span class="action" id="action7">Demo ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article>
+                        <a class="work" href="Template4/index.html" target="_blank" rel="noopener" aria-labelledby="name8 action8">
+                            <div class="shot">
+                                <img src="images/project-4.webp" width="1320" height="880" loading="lazy" alt="Desktop-Ansicht von CloudBudget">
+                            </div>
+                            <div class="detail">
+                                <div class="role">
+                                    Landingpage · Finanz-App
+                                </div>
+                                <h3 id="name8">CloudBudget</h3>
+                                <p>Responsives Layout mit Flexbox, Inhaltssektionen und Kontaktformular-Oberfläche.</p>
+                                <p>Deutsche Textfassung.</p>
+                                <ul class="tags" aria-label="Technologien"><li>HTML5</li><li>CSS3</li><li>Flexbox</li></ul>
+                                <span class="action" id="action8">Demo ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article>
+                        <a class="work" href="Template2/index.html" target="_blank" rel="noopener" aria-labelledby="name9 action9">
+                            <div class="shot">
+                                <img src="images/project-2.webp" width="1320" height="880" loading="lazy" alt="Desktop-Ansicht von Biruang">
+                            </div>
+                            <div class="detail">
+                                <div class="role">
+                                    E-Commerce · Frontend-Demo
+                                </div>
+                                <h3 id="name9">Biruang</h3>
+                                <p>Produktübersichten, Bildslider und mobile Navigation. Kein echtes Shopsystem.</p>
+                                <p><strong>Designgrundlage:</strong> Externe Designvorlage. Eigenständige technische Umsetzung; mobile Navigation und Slider nachträglich überarbeitet.</p>
+                                <ul class="tags" aria-label="Technologien"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>jQuery</li></ul>
+                                <span class="action" id="action9">Demo ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article>
+                        <a class="work" href="Template3/index.html" target="_blank" rel="noopener" aria-labelledby="name10 action10">
+                            <div class="shot">
+                                <img src="images/project-3.webp" width="1320" height="880" loading="lazy" alt="Desktop-Ansicht von Bazinger">
+                            </div>
+                            <div class="detail">
+                                <div class="role">
+                                    Landingpage · App-Präsentation
+                                </div>
+                                <h3 id="name10">Bazinger</h3>
+                                <p>Responsiver Seitenaufbau mit Slider, Galerie sowie Video- und Kontaktbereich.</p>
+                                <p><strong>Mein Beitrag:</strong> Eigenständige technische Umsetzung; responsive CSS-Regeln nachträglich überarbeitet.</p>
+                                <ul class="tags" aria-label="Technologien"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>jQuery</li></ul>
+                                <span class="action" id="action10">Demo ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article>
+                        <a class="work" href="Template1/index.html" target="_blank" rel="noopener" aria-labelledby="name11 action11">
+                            <div class="shot">
+                                <img src="images/project-1.webp" width="1320" height="880" loading="lazy" alt="Desktop-Ansicht von Blogin">
+                            </div>
+                            <div class="detail">
+                                <div class="role">
+                                    Blog · Magazin
+                                </div>
+                                <h3 id="name11">Blogin</h3>
+                                <p>Semantische HTML-Struktur, Artikelübersicht, Sidebar und CSS-Hover-Effekte.</p>
+                                <p><strong>Designgrundlage:</strong> Externe Designvorlage. Eigenständige technische Umsetzung.</p>
+                                <ul class="tags" aria-label="Technologien"><li>HTML5</li><li>CSS3</li><li>Media Queries</li></ul>
+                                <span class="action" id="action11">Demo ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (neuer Tab)</span></span>
+                            </div>
+                        </a>
+                    </article>
                 </div>
             </div>
         </section>
         <section class="profile section" id="profil">
             <div class="wrap profile-grid">
                 <div>
-                    <p class="eyebrow">03 / Profil</p>
                     <h2>Über mich</h2>
                     <p>Ich bin Webentwickler mit abgeschlossenem Masterstudium der Informatik und mehrjähriger praktischer Erfahrung in der Konzeption, Entwicklung und Pflege von Webseiten.</p>
                     <p>Meine Schwerpunkte liegen in der Frontend-Entwicklung mit HTML, CSS/SCSS und JavaScript sowie in der Umsetzung von CMS-Projekten mit TYPO3 und WordPress. Ich bringe Erfahrung in der eigenständigen Entwicklung, in Teamprojekten, bei Relaunches und in der Fehleranalyse mit.</p>
@@ -251,42 +278,73 @@
                 <div class="skills profile-summary">
                     <h3>Mein Schwerpunkt</h3>
                     <dl>
-                        <div><dt>Frontend</dt><dd>Responsive Webseiten und Design-to-Code</dd></div>
-                        <div><dt>CMS</dt><dd>Individuelle Umsetzung, Pflege und Weiterentwicklung</dd></div>
-                        <div><dt>Arbeitsweise</dt><dd>Eigenständige Entwicklung, Zusammenarbeit im Team und technische Fehleranalyse</dd></div>
+                        <div>
+                            <dt>Frontend</dt><dd>Responsive Webseiten und Design-to-Code</dd>
+                        </div>
+                        <div>
+                            <dt>CMS</dt><dd>Individuelle Umsetzung, Pflege und Weiterentwicklung</dd>
+                        </div>
+                        <div>
+                            <dt>Arbeitsweise</dt><dd>Eigenständige Entwicklung, Zusammenarbeit im Team und technische Fehleranalyse</dd>
+                        </div>
                     </dl>
                 </div>
             </div>
         </section>
         <section class="section skills-section" id="kenntnisse">
             <div class="wrap">
-                <p class="eyebrow">04 / Tech Stack</p>
                 <div class="section-heading">
                     <h2>Kenntnisse &amp; Technologien</h2>
                     <p>Technische und gestalterische Kenntnisse aus Berufspraxis, Studium und eigenen Frontend-Projekten.</p>
                 </div>
                 <div class="skills-grid">
-                    <article class="skill-card"><p class="eyebrow">01</p><h3>Frontend-Entwicklung</h3><p>HTML5, CSS3, SCSS / Sass, JavaScript, jQuery, Flexbox, CSS Grid, Responsive Webdesign</p></article>
-                    <article class="skill-card"><p class="eyebrow">02</p><h3>Webdesign &amp; Gestaltung</h3><p>Figma, Adobe Photoshop, Screendesign, Umsetzung von Designvorlagen</p></article>
-                    <article class="skill-card"><p class="eyebrow">03</p><h3>CMS &amp; Templates</h3><p>WordPress, Elementor, TYPO3, Fluid, TypoScript</p></article>
-                    <article class="skill-card"><p class="eyebrow">04</p><h3>Backend &amp; Datenbanken</h3><p>PHP, MySQL</p></article>
-                    <article class="skill-card"><p class="eyebrow">05</p><h3>Versionsverwaltung &amp; Build-Tools</h3><p>Git, Gulp, npm</p></article>
-                    <article class="skill-card"><p class="eyebrow">06</p><h3>Entwicklungswerkzeuge</h3><p>PhpStorm, WebStorm, Visual Studio Code, MAMP, OpenServer</p></article>
-                    <article class="skill-card"><p class="eyebrow">07</p><h3>3D &amp; Webtechnologien</h3><p>Blender, Blend4Web, WebGL (Bachelorprojekt)</p></article>
-                    <article class="skill-card"><p class="eyebrow">08</p><h3>Betriebssysteme</h3><p>Windows, macOS</p></article>
+                    <article class="skill-card">
+                        <h3>Frontend-Entwicklung</h3>
+                        <p>HTML5, CSS3, SCSS / Sass, JavaScript, jQuery, Flexbox, CSS Grid, Responsive Webdesign</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Webdesign &amp; Gestaltung</h3>
+                        <p>Figma, Adobe Photoshop, Screendesign, Umsetzung von Designvorlagen</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>CMS &amp; Templates</h3>
+                        <p>WordPress, Elementor, TYPO3, Fluid, TypoScript</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Backend &amp; Datenbanken</h3>
+                        <p>PHP, MySQL</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Versionsverwaltung &amp; Build-Tools</h3>
+                        <p>Git, Gulp, npm</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Entwicklungswerkzeuge</h3>
+                        <p>PhpStorm, WebStorm, Visual Studio Code, MAMP, OpenServer</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>3D &amp; Webtechnologien</h3>
+                        <p>Blender, Blend4Web, WebGL (Bachelorprojekt)</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Betriebssysteme</h3>
+                        <p>Windows, macOS</p>
+                    </article>
                 </div>
             </div>
         </section>
         <section class="section career" id="werdegang">
             <div class="wrap">
-                <p class="eyebrow">05 / Werdegang</p>
-                <div class="section-heading"><h2>Erfahrung &amp; Ausbildung</h2><p>Berufspraxis in der Webentwicklung und akademischer Hintergrund in der Informatik.</p></div>
+                <div class="section-heading">
+                    <h2>Erfahrung &amp; Ausbildung</h2>
+                    <p>Berufspraxis in der Webentwicklung und akademischer Hintergrund in der Informatik.</p>
+                </div>
                 <div class="career-grid">
                     <div>
                         <h3 class="career-heading">Berufserfahrung</h3>
                         <article class="career-card">
                             <p class="eyebrow">04/2018 – 10/2024</p>
-                            <h3>Werkstudent Webentwicklung</h3>
+                            <h4>Werkstudent Webentwicklung</h4>
                             <p class="career-place">audimax MEDIEN GmbH · Nürnberg</p>
                             <ul>
                                 <li>Eigenständige Entwicklung von TYPO3-Webseiten mit Fluid und TypoScript</li>
@@ -301,13 +359,13 @@
                         <h3 class="career-heading">Akademische Ausbildung</h3>
                         <article class="career-card">
                             <p class="eyebrow">04/2018 – 09/2026</p>
-                            <h3>Master of Science · Informatik</h3>
+                            <h4>Master of Science · Informatik</h4>
                             <p class="career-place">Friedrich-Alexander-Universität Erlangen-Nürnberg</p>
                             <p>Masterarbeit: Forensische Analyse von Hardware- und Software-Kryptowallets unter besonderer Berücksichtigung von Live- und Memory-Forensik.</p>
                         </article>
                         <article class="career-card">
                             <p class="eyebrow">09/2013 – 03/2018</p>
-                            <h3>Bachelor of Science · Informatik</h3>
+                            <h4>Bachelor of Science · Informatik</h4>
                             <p class="career-place">Hochschule Schmalkalden</p>
                             <p>Bachelorarbeit: Browsergame mit Blend4Web (JavaScript, Blender, WebGL).</p>
                         </article>
@@ -318,7 +376,6 @@
         <section class="section contact" id="kontakt">
             <div class="wrap contact-inner">
                 <div>
-                    <p class="eyebrow">06 / Kontakt</p>
                     <h2>Kontakt aufnehmen</h2>
                     <p>Ich freue mich über den Austausch zu Webprojekten und beruflichen Möglichkeiten.</p>
                     <p>Nürnberg, Deutschland</p>

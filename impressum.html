@@ -4,21 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex">
-    <title>Impressum | Arbi Akbulatov – Portfolio</title>
+    <title>Impressum – Arbi Akbulatov</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/legal.css">
+    <script defer src="assets/navigation.js"></script>
 </head>
-<body class="legal-page">
-    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
-    <header class="site-header">
-        <div class="wrap header-inner">
-            <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">AA</span> Arbi Akbulatov</a>
-            <a href="index.html">Zurück zum Portfolio</a>
+<body id="start" class="legal-page">
+    <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+    <header>
+        <div class="wrap bar">
+            <a class="brand" href="index.html#start"><svg width="44" height="36" viewBox="0 0 44 36" aria-hidden="true"><path fill="currentColor" d="M0 33 14 3h7L7 33zm14 0L28 3h3l13 30h-8l-7-16-7 16z"/></svg>Arbi Akbulatov</a>
+            <button id="menu" aria-controls="nav" aria-expanded="false" hidden>Menü</button>
+            <nav id="nav" aria-label="Hauptnavigation">
+                <a href="index.html#referenzen">CMS-Projekte</a>
+                <a href="index.html#projekte">Frontend</a>
+                <a href="index.html#profil">Profil</a>
+                <a href="index.html#kenntnisse">Kenntnisse</a>
+                <a href="index.html#werdegang">Werdegang</a>
+                <a class="cta" href="index.html#kontakt">Kontakt</a>
+            </nav>
         </div>
     </header>
-    <main id="inhalt" class="legal-main">
-        <h1>Impressum</h1>
+    <main id="inhalt">
+        <div class="legal-head">
+            <div class="measure">
+                <a class="back" href="index.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Zurück zum Portfolio</a>
+                <h1>Impressum</h1>
+                <nav class="legal-switch" aria-label="Rechtliche Seiten">
+                    <a href="impressum.html" aria-current="page">Impressum</a>
+                    <a href="datenschutz.html">Datenschutz</a>
+                </nav>
+            </div>
+        </div>
+        <div class="document measure">
         <h2>Anbieter gemäß § 18 Abs. 1 MStV</h2>
         <address>Arbi Akbulatov<br>
         Regensburger Str. 6, App. 1.32<br>
@@ -29,6 +48,7 @@
         <h2>Über diese Webseite</h2>
         <p>Diese Webseite dient der persönlichen beruflichen Präsentation und der Darstellung ausgewählter Arbeitsproben und Referenzprojekte im Bereich Webentwicklung. Die verlinkten Frontend-Demos dienen der Veranschaulichung und sind keine produktiven Shops oder Dienstleistungsangebote.</p>
         <p class="legal-date">Stand: 10. Dezember 2026</p>
+        </div>
     </main>
     <footer class="site-footer">
         <div class="wrap footer-inner">
@@ -37,6 +57,7 @@
                 <a href="impressum.html" aria-current="page">Impressum</a>
                 <a href="datenschutz.html">Datenschutz</a>
                 <a href="index.html">Portfolio</a>
+                <a href="#start">Nach oben ↑</a>
             </nav>
         </div>
     </footer>
